@@ -13,7 +13,7 @@ The namespace is `hydrahon`. The table handles come from a small generator calle
 From your project directory:
 
 ```bash
-epm add echopack/hydrahon --git https://github.com/echopack/hydrahon --range ^0.1
+epm add echopack/hydrahon
 ```
 
 That writes a `#[requires:]` line and vendors the sources. hydrahon has no dependencies and no C.

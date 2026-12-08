@@ -44,7 +44,7 @@ hydrahon::Sql $sql = guard $q->sql<Postgres>();
 `app::UserTable` comes from `hydragen`, which reads a plain struct marked `#[hydrahon::table: 'users']`. That `guard` is the error handling: a statement the dialect can't express comes back as an error, not as broken SQL. [Getting started](/guide/) builds from there.
 
 ```bash
-epm add echopack/hydrahon --git https://github.com/echopack/hydrahon --range ^0.1
+epm add echopack/hydrahon
 ```
 
 It's all Echo, with no dependencies. hydrahon renders, your driver runs.

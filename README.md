@@ -17,7 +17,7 @@ The [guide](https://echopack.github.io/hydrahon/guide/) has the walk with all th
 From your project directory:
 
 ```bash
-epm add echopack/hydrahon --git https://github.com/echopack/hydrahon --range ^0.1
+epm add echopack/hydrahon
 ```
 
 hydrahon has no dependencies and no C. The table handles come from `hydragen`, a separate program you install once:
